@@ -296,6 +296,8 @@ section { padding: 7rem 4rem; }
 }
 
 .work-card {
+  color: inherit;
+  text-decoration: none;
   background: var(--card);
   border: 0.5px solid var(--border);
   aspect-ratio: 4/5;
@@ -309,6 +311,10 @@ section { padding: 7rem 4rem; }
 }
 
 .work-card:hover { border-color: rgba(255,255,255,0.25); }
+.work-card:focus-visible, .game-row:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
 .work-card:hover .work-overlay { opacity: 1; }
 
 .work-visual {
@@ -353,6 +359,8 @@ section { padding: 7rem 4rem; }
 #games { border-top: 0.5px solid var(--border); }
 
 .game-row {
+  color: inherit;
+  text-decoration: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
