@@ -111,7 +111,7 @@
     // Render screenshots
     imageList.forEach((src, i) => {
       const item = document.createElement('div');
-      item.className = 'gallery-item';
+      item.className = 'gallery-item reveal';
       item.innerHTML = `<img src="${src}" alt="${game.title} screenshot ${i+1}" loading="lazy"/>`;
       item.addEventListener('click', () => openLightbox(i));
       grid.appendChild(item);
