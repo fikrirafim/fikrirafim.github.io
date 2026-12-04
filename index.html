@@ -1,259 +1,393 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="description" content="Explore the 3D art, game development projects, and creative portfolio of Fikri."/>
-<title>Fikri Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="style.css"/>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Fikri Rafi Maulana — Developer and 3D artist. Explore selected works, game projects, and creative experiments." />
+    <meta name="theme-color" content="#0b0f0d" />
+    <title>Fikri Rafi — Creative Developer & 3D Artist</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
 </head>
-<body>
 
-<nav>
-  <div class="nav-logo">FIKRI</div>
-  <ul class="nav-links">
-    <li><a href="#about">About Me</a></li>
-    <li><a href="#works">3D Result</a></li>
-    <li><a href="#games">Game Project</a></li>
-    <li><a href="#contact">Get In Touch</a></li>
-  </ul>
-  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+<body class="home-page">
 
-<div class="nav-drawer" id="drawer">
-  <a href="#about" onclick="closeMenu()">About Me</a>
-  <a href="#works" onclick="closeMenu()">3D Result</a>
-  <a href="#games" onclick="closeMenu()">Game Project</a>
-  <a href="#contact" onclick="closeMenu()">Get In Touch</a>
-</div>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-logo" href="#home" aria-label="Fikri home">F<span>.</span></a>
 
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-content">
-    <div class="hero-eyebrow">3D Artist &amp; Game Developer</div>
-    <div class="hero-name">FIKRI</div>
-    <div class="hero-sub">Portfolio — Crafting worlds, one render at a time</div>
-    <a class="hero-cta" href="#works">View My Work &rarr;</a>
-  </div>
-  <div class="hero-scroll">
-    <div class="scroll-line"></div>
-    Scroll
-  </div>
-</section>
+        <div class="nav-links" id="navLinks">
+            <a href="#about">About <span>01</span></a>
+            <a href="#works">Works <span>02</span></a>
+            <a href="#games">Games <span>03</span></a>
+            <a href="#contact">Contact <span>04</span></a>
+        </div>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="section-label">01 &mdash; About Me</div>
-  <div class="about-grid">
-    <div class="about-number">FK</div>
-    <div class="about-text">
-      <h2>Turning Vision Into Reality</h2>
-      <p>Hi, I'm Fikri — a 3D artist and game developer passionate about creating immersive visual experiences. I blend technical precision with artistic intuition to craft renders and games that leave a lasting impression.</p>
-      <p>From high-fidelity 3D renders to fully playable game projects, every piece I create carries a story.</p>
-      <div class="about-tags">
-        <span class="tag">Blender</span>
-        <span class="tag">Unity</span>
-        <span class="tag">C#</span>
-        <span class="tag">C++</span>
-        <span class="tag">Laravel</span>
-        <span class="tag">Figma</span>
-        <!-- <span class="tag">Cinema 4D</span> -->
-        <!-- <span class="tag">Unreal Engine</span> -->
-        <!-- <span class="tag">Substance Painter</span> -->
-        <!-- <span class="tag">After Effects</span> -->
-      </div>
-    </div>
-  </div>
-</section>
+        <a href="#contact" class="nav-availability">
+            <span class="availability-dot"></span>
+            Let's talk
+        </a>
 
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false"
+            aria-controls="navDrawer" onclick="toggleMenu()">
+            <span></span><span></span>
+        </button>
+    </nav>
 
-<!-- 3D WORKS -->
-<section id="works">
-  <div class="section-label">02 &mdash; 3D Result</div>
-  <div class="works-grid">
-
-    <a class="work-card" href="gallery.html?project=hojiro">
-      <div class="work-visual">
-        <img src="img/HOJIRO/HOJIROOVERVIEW.png" alt="Hojiro" loading="lazy"/>
-      </div>
-      <div class="work-overlay"></div>
-      <div class="work-info"><div class="work-cat">Character</div><div class="work-title">Hojiro</div></div>
-    </a>
-
-    <a class="work-card" href="gallery.html?project=ironfall">
-      <div class="work-visual">
-        <img src="img/IRONFALL/IRONFALLOVERVIEW.png" alt="Ironfall" loading="lazy"/>
-      </div>
-      <div class="work-overlay"></div>
-      <div class="work-info"><div class="work-cat">Weapon</div><div class="work-title">Ironfall</div></div>
-    </a>
-
-    <a class="work-card" href="gallery.html?project=ironshard">
-      <div class="work-visual">
-        <img src="img/IRONSHARD/IronShard_LowPoly.png" alt="Troll Hunter" loading="lazy"/>
-      </div>
-      <div class="work-overlay"></div>
-      <div class="work-info"><div class="work-cat">Weapon</div><div class="work-title">Troll Hunter</div></div>
-    </a>
-
-    <a class="work-card" href="gallery.html?project=room">
-      <div class="work-visual">
-        <img src="img/ROOM/ROOMOVERVIEW.png" alt="Minimalist Room" loading="lazy"/>
-      </div>
-      <div class="work-overlay"></div>
-      <div class="work-info"><div class="work-cat">Room</div><div class="work-title">Minimalist Room</div></div>
-    </a>
-
-    <a class="work-card" href="gallery.html?project=primalowl">
-      <div class="work-visual">
-        <img src="img/PRIMALOWL/PRIMAL_OWL.png" alt="Primal Owl" loading="lazy"/>
-      </div>
-      <div class="work-overlay"></div>
-      <div class="work-info"><div class="work-cat">Character</div><div class="work-title">Primal Owl</div></div>
-    </a>
-
-    <div class="work-card" style="border-style:dashed; display:flex; align-items:center; justify-content:center; cursor:default;">
-      <div style="text-align:center; color:var(--muted);">
-        <div style="font-size:2rem; margin-bottom:0.5rem; opacity:0.3;">+</div>
-        <div style="font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase;">More Coming Soon</div>
-      </div>
+    <div class="nav-drawer" id="navDrawer">
+        <a href="#about" onclick="closeMenu()">About <span>01</span></a>
+        <a href="#works" onclick="closeMenu()">Works <span>02</span></a>
+        <a href="#games" onclick="closeMenu()">Games <span>03</span></a>
+        <a href="#contact" onclick="closeMenu()">Contact <span>04</span></a>
+        <div class="drawer-note">CREATIVE MIND. DIGITAL CRAFT.</div>
     </div>
 
-  </div>
-</section>
+    <main>
+        <!-- HERO -->
+        <section class="hero-section" id="home">
+            <div class="hero-topline">
+                <span>FIKRI RAFI MAULANA <span class="topline-divider">/</span> PORTFOLIO 2026</span>
+                <span><span class="availability-dot"></span> INDONESIA — AVAILABLE FOR OPPORTUNITIES</span>
+            </div>
 
-<!-- GAME PROJECTS -->
-<section id="games">
-  <div class="section-label">03 &mdash; Game Project</div>
+            <div class="hero-main">
+                <div class="hero-copy">
+                    <p class="eyebrow hero-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        DEVELOPER & 3D ARTIST
+                    </p>
 
-  <!-- 3D Shooter -->
-  <div class="games-list">
-    <a class="game-row" href="games.html?game=shooterroyale">
-      <div class="game-left">
-        <div class="game-num">01</div>
-        <div>
-          <div class="game-name">3D Shooter Royale</div>
-          <div class="game-platform">Unity &bull; 3D Action</div>
-        </div>
-      </div>
-      <div class="game-right">
-        <span class="game-badge">Done</span>
-        <span class="arrow">→</span>
-      </div>
-    </a>
-    
-    <!-- Mystery Norph -->
-    <a class="game-row" href="games.html?game=mysterymorph">
-        <div class="game-left">
-          <div class="game-num">02</div>
-          <div>
-            <div class="game-name">Mystery Morph</div>
-            <div class="game-platform">Unity &bull; 2D Platform</div>
-          </div>
-        </div>
-        <div class="game-right">
-          <span class="game-badge">In Progress</span>
-          <span class="arrow">→</span>
-        </div>
-      </a>
-      
-    <!-- Flappy Bird -->
-    <a class="game-row" href="games.html?game=flappybird">
-        <div class="game-left">
-          <div class="game-num">03</div>
-          <div>
-            <div class="game-name">Flappy Bird</div>
-            <div class="game-platform">Unity &bull; Endless Running</div>
-          </div>
-        </div>
-        <div class="game-right">
-          <span class="game-badge">Done</span>
-          <span class="arrow">→</span>
-        </div>
-      </a>
+                    <h1 class="hero-name">
+                        <span>FIKRI</span>
+                        <span class="hero-name-outline">RAFI<span class="hero-period">.</span></span>
+                    </h1>
 
-    <!-- RLGL -->
-    <a class="game-row" href="games.html?game=rlgl">
-        <div class="game-left">
-          <div class="game-num">04</div>
-          <div>
-            <div class="game-name">Red Light Green Light</div>
-            <div class="game-platform">Unity &bull; 3D Arcade</div>
-          </div>
-        </div>
-        <div class="game-right">
-          <span class="game-badge">Done</span>
-          <span class="arrow">→</span>
-        </div>
-      </a>
-    <!-- Glass Bridge -->
-    <a class="game-row" href="games.html?game=glassbridge">
-        <div class="game-left">
-          <div class="game-num">05</div>
-          <div>
-            <div class="game-name">Glass Bridge</div>
-            <div class="game-platform">Unity &bull; 3D Arcade</div>
-          </div>
-        </div>
-        <div class="game-right">
-          <span class="game-badge">Done</span>
-          <span class="arrow">→</span>
-        </div>
-      </a>
+                    <div class="hero-bottom">
+                        <p class="hero-description">
+                            I turn ideas into <span>digital experiences</span> —
+                            from functional applications to interactive worlds and 3D creations.
+                        </p>
+                        <a href="#works" class="round-link" aria-label="Explore selected works">
+                            <span>VIEW<br>SELECTED WORK</span>
+                            <span class="round-link-arrow">↘</span>
+                        </a>
+                    </div>
+                </div>
 
-    <!-- Shadow Memories -->
-    <a class="game-row" href="games.html?game=shadowmemories">
-        <div class="game-left">
-          <div class="game-num">06</div>
-          <div>
-            <div class="game-name">Shadow Memories</div>
-            <div class="game-platform">Unity &bull; 2D Platform</div>
-          </div>
-        </div>
-        <div class="game-right">
-          <span class="game-badge">In Progress</span>
-          <span class="arrow">→</span>
-        </div>
-      </a>
-  </div>
-</section>
+                <aside class="hero-art reveal" aria-label="Professional profile snapshot">
+                    <div class="hero-art-top">
+                        <span>PROFILE SNAPSHOT</span>
+                        <span>01 / 03</span>
+                    </div>
+                    <div class="hero-profile-mark">
+                        <span>F<span>.</span></span>
+                        <div class="profile-mark-orbit"></div>
+                    </div>
+                    <div class="hero-profile-copy">
+                        <p class="profile-kicker">DEVELOPMENT <span>×</span> CREATIVITY</p>
+                        <h2>Building with<br>purpose & curiosity.</h2>
+                        <p class="profile-summary">A multidisciplinary creative focused on development, interactive experiences, and visual craft.</p>
+                    </div>
+                    <div class="hero-profile-tags">
+                        <span>APPLICATIONS</span>
+                        <span>GAME DEV</span>
+                        <span>3D ART</span>
+                    </div>
+                    <div class="hero-art-coordinate">BANDUNG, INDONESIA<br>AVAILABLE FOR OPPORTUNITIES</div>
+                </aside>
+            </div>
 
-<!-- CONTACT -->
-<section id="contact">
-  <div class="section-label">04 &mdash; Get In Touch</div>
-  <div class="contact-big">Let's Build<br>Something <span>Epic</span></div>
-  <div class="contact-sub">Open for freelance work, collaborations, and creative projects.</div>
+            <div class="hero-footer">
+                <span>SCROLL TO DISCOVER</span>
+                <span class="hero-footer-line"></span>
+                <span>DEVELOPMENT / DESIGN / EXPERIMENT</span>
+            </div>
+        </section>
 
-  <form class="contact-form" id="contactForm" action="https://formspree.io/f/xbglkqzp" method="POST">
-    <input type="text" name="name" placeholder="Your Name" required/>
-    <input type="email" name="email" placeholder="Your Email" required/>
-    <input type="text" name="_subject" placeholder="Subject" style="display:none"/> <!-- optional -->
-    <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="section-heading reveal">
+                <span class="section-index">01 / ABOUT ME</span>
+                <span class="section-rule"></span>
+                <span class="section-side-note">A LITTLE INTRODUCTION</span>
+            </div>
 
-    <input type="text" name="_gotcha" style="display:none"/>
+            <div class="about-layout">
+                <div class="about-mark reveal">
+                    <span class="about-mark-top">PERSONAL<br>PROFILE</span>
+                    <img src="img/PP/profile_photo.jpg" alt="">
+                    <!-- <span class="about-mark-symbol">F<span>.</span></span>
+                    <span class="about-mark-bottom">EST. 2003<br>INDONESIA</span> -->
+                </div>
 
-    <button type="submit" class="submit-btn">Send Message</button>
-    <div class="form-status" id="formStatus"></div>
-  </form>
+                <div class="about-content reveal">
+                    <p class="eyebrow"><span class="eyebrow-line"></span> WHO I AM</p>
+                    <h2 class="section-title">
+                        Turning vision<br>
+                        into <span class="text-accent">reality.</span>
+                    </h2>
+                    <div class="about-description">
+                        <p>
+                            I'm Fikri, a developer and creative enthusiast who enjoys
+                            bringing ideas to life through technology and visual design.
+                            I explore the intersection of functionality and creativity —
+                            building applications, experimenting with game development,
+                            and creating 3D assets.
+                        </p>
+                        <p>
+                            I believe every project is an opportunity to learn something
+                            new, solve a problem, and make something meaningful.
+                            My approach is driven by curiosity, continuous improvement,
+                            and attention to detail.
+                        </p>
+                    </div>
 
-  <div class="contact-socials">
-    <a href="https://www.instagram.com/fikrm27?stkn=M3NpeHZ2cGkyZHk4" target="_blank" rel="noopener noreferrer">Instagram</a>
-    <a href="https://www.linkedin.com/in/fikri-rafi-maulana-34552b251/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-  </div>
-</section>
+                    <div class="skills-block">
+                        <span class="skills-label">TOOLS & TECHNOLOGIES</span>
+                        <div class="skill-tags">
+                            <span>Blender</span>
+                            <span>Unity</span>
+                            <span>C#</span>
+                            <span>C++</span>
+                            <span>Laravel</span>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<footer>
-  <div>© 2026 Fikri — All rights reserved</div>
-  <div>Designed with precision</div>
-</footer>
+        <!-- SELECTED WORKS -->
+        <section class="section works-section" id="works">
+            <div class="section-heading reveal">
+                <span class="section-index">02 / SELECTED WORKS</span>
+                <span class="section-rule"></span>
+                <span class="section-side-note">3D ART & VISUAL EXPERIMENTS</span>
+            </div>
 
+            <div class="works-intro reveal">
+                <h2 class="section-title">Things I've<br><span class="text-accent">crafted.</span></h2>
+                <p>A selection of visual explorations and 3D projects. Each project reflects an approach to modeling, composition, and visual problem-solving.</p>
+            </div>
 
-<script src="script.js"></script>
+            <div class="works-grid">
+                <a href="gallery.html?project=hojiro" class="work-card work-card-large reveal">
+                    <div class="work-image">
+                        <img src="img/HOJIRO/HOJIROOVERVIEW.png" alt="Hojiro 3D character project" loading="lazy">
+                        <span class="work-open">↗</span>
+                        <span class="work-image-index">01</span>
+                    </div>
+                    <div class="work-info">
+                        <div>
+                            <h3>Hojiro</h3><span>CHARACTER DESIGN</span>
+                        </div>
+                        <span class="work-year">2026</span>
+                    </div>
+                </a>
 
+                <a href="gallery.html?project=ironfall" class="work-card reveal">
+                    <div class="work-image">
+                        <img src="img/IRONFALL/IRONFALLOVERVIEW.png" alt="Ironfall fantasy weapon project"
+                            loading="lazy">
+                        <span class="work-open">↗</span>
+                        <span class="work-image-index">02</span>
+                    </div>
+                    <div class="work-info">
+                        <div>
+                            <h3>Ironfall</h3><span>WEAPON DESIGN</span>
+                        </div>
+                        <span class="work-year">2026</span>
+                    </div>
+                </a>
+
+                <a href="gallery.html?project=ironshard" class="work-card reveal">
+                    <div class="work-image">
+                        <img src="img/IRONSHARD/IronShard_LowPoly.png" alt="Troll Hunter low poly weapon project"
+                            loading="lazy">
+                        <span class="work-open">↗</span>
+                        <span class="work-image-index">03</span>
+                    </div>
+                    <div class="work-info">
+                        <div>
+                            <h3>Troll Hunter</h3><span>WEAPON DESIGN</span>
+                        </div>
+                        <span class="work-year">2026</span>
+                    </div>
+                </a>
+
+                <a href="gallery.html?project=room" class="work-card reveal">
+                    <div class="work-image">
+                        <img src="img/ROOM/ROOMOVERVIEW.png" alt="Minimalist Room environment project" loading="lazy">
+                        <span class="work-open">↗</span>
+                        <span class="work-image-index">04</span>
+                    </div>
+                    <div class="work-info">
+                        <div>
+                            <h3>Minimalist Room</h3><span>ENVIRONMENT</span>
+                        </div>
+                        <span class="work-year">2026</span>
+                    </div>
+                </a>
+
+                <a href="gallery.html?project=primalowl" class="work-card reveal">
+                    <div class="work-image">
+                        <img src="img/PRIMALOWL/PRIMAL_OWL.png" alt="Primal Owl creature design project" loading="lazy">
+                        <span class="work-open">↗</span>
+                        <span class="work-image-index">05</span>
+                    </div>
+                    <div class="work-info">
+                        <div>
+                            <h3>Primal Owl</h3><span>CHARACTER DESIGN</span>
+                        </div>
+                        <span class="work-year">2026</span>
+                    </div>
+                </a>
+
+                <div class="work-card work-card-coming reveal">
+                    <span class="coming-symbol">+</span>
+                    <span class="coming-label">MORE EXPERIMENTS<br>COMING SOON</span>
+                    <span class="coming-index">06 / ∞</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- GAME PROJECTS -->
+        <section class="section games-section" id="games">
+            <div class="section-heading reveal">
+                <span class="section-index">03 / GAME PROJECTS</span>
+                <span class="section-rule"></span>
+                <span class="section-side-note">INTERACTIVE WORLDS</span>
+            </div>
+
+            <div class="games-intro reveal">
+                <h2 class="section-title">Play is a<br><span class="text-accent">serious craft.</span></h2>
+                <p>A selection of interactive projects developed with Unity, exploring gameplay systems, mechanics, and player experience.</p>
+            </div>
+
+            <div class="games-list">
+                <a href="games.html?game=shooterroyale" class="game-row reveal">
+                    <span class="game-number">01</span>
+                    <span class="game-name">3D Shooter Royale</span>
+                    <span class="game-category">UNITY / 3D ACTION</span>
+                    <span class="game-status status-done">DONE</span>
+                    <span class="game-arrow">↗</span>
+                </a>
+
+                <a href="games.html?game=mysterymorph" class="game-row reveal">
+                    <span class="game-number">02</span>
+                    <span class="game-name">Mystery Morph</span>
+                    <span class="game-category">UNITY / 2D PLATFORM</span>
+                    <span class="game-status status-progress">IN PROGRESS</span>
+                    <span class="game-arrow">↗</span>
+                </a>
+
+                <a href="games.html?game=flappybird" class="game-row reveal">
+                    <span class="game-number">03</span>
+                    <span class="game-name">Flappy Bird</span>
+                    <span class="game-category">UNITY / ENDLESS RUNNING</span>
+                    <span class="game-status status-done">DONE</span>
+                    <span class="game-arrow">↗</span>
+                </a>
+
+                <a href="games.html?game=rlgl" class="game-row reveal">
+                    <span class="game-number">04</span>
+                    <span class="game-name">Red Light Green Light</span>
+                    <span class="game-category">UNITY / 3D ARCADE</span>
+                    <span class="game-status status-done">DONE</span>
+                    <span class="game-arrow">↗</span>
+                </a>
+
+                <a href="games.html?game=glassbridge" class="game-row reveal">
+                    <span class="game-number">05</span>
+                    <span class="game-name">Glass Bridge</span>
+                    <span class="game-category">UNITY / 3D ARCADE</span>
+                    <span class="game-status status-done">DONE</span>
+                    <span class="game-arrow">↗</span>
+                </a>
+
+                <a href="games.html?game=shadowmemories" class="game-row reveal">
+                    <span class="game-number">06</span>
+                    <span class="game-name">Shadow Memories</span>
+                    <span class="game-category">UNITY / 2D PLATFORM</span>
+                    <span class="game-status status-progress">IN PROGRESS</span>
+                    <span class="game-arrow">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+            <div class="contact-topline reveal">
+                <span>04 / GET IN TOUCH</span>
+                <span>HAVE A PROJECT IN MIND?</span>
+            </div>
+
+            <div class="contact-main reveal">
+                <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT IDEA STARTS HERE</p>
+                <h2>LET'S MAKE<br>SOMETHING <span>MATTER.</span></h2>
+                <p class="contact-subtitle">Have an idea, an opportunity, or just want to connect? My inbox is open.</p>
+            </div>
+
+            <div class="contact-layout">
+                <form id="contactForm" class="contact-form reveal" action="https://formspree.io/f/xbglkqzp"
+                    method="POST">
+                    <div class="form-row">
+                        <label for="name">YOUR NAME</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">EMAIL ADDRESS</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+
+                    <input type="hidden" name="_subject" value="New Portfolio Contact">
+                    <input type="text" name="_gotcha" class="form-honeypot" tabindex="-1" autocomplete="off">
+
+                    <div class="form-row">
+                        <label for="message">TELL ME ABOUT IT</label>
+                        <textarea id="message" name="message" rows="4" placeholder="What's on your mind?"
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span>SEND MESSAGE</span><span>↗</span>
+                    </button>
+                    <p class="form-status" id="formStatus" aria-live="polite"></p>
+                </form>
+
+                <aside class="contact-aside reveal">
+                    <div class="contact-aside-block">
+                        <span class="aside-label">ELSEWHERE</span>
+                        <a href="https://www.instagram.com/fikrm27?stkn=M3NpeHZ2cGkyZHk4" target="_blank"
+                            rel="noopener noreferrer">Instagram ↗</a>
+                        <a href="https://www.linkedin.com/in/fikri-rafi-maulana-34552b251/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn ↗</a>
+                    </div>
+                    <div class="contact-aside-block">
+                        <span class="aside-label">BASED IN</span>
+                        <p>Bandung, Indonesia</p>
+                    </div>
+                    <div class="contact-aside-stamp">LET'S<br>CREATE<span>↗</span></div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="#home" class="footer-logo">F<span>.</span></a>
+        <span>© 2026 FIKRI — ALL RIGHTS RESERVED</span>
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="reveal.js"></script>
 </body>
+
 </html>

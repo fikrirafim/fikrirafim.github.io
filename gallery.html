@@ -1,49 +1,55 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="description" content="Browse Fikri 3D art portfolio, including characters, weapons, and environments."/>
-<title>Gallery — Fikri Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="style.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse Fikri's 3D art portfolio, including characters, weapons, and environments." />
+  <meta name="theme-color" content="#0b0f0d" />
+  <title>Gallery — Fikri Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body class="gallery-page">
 
-<!-- HEADER -->
-<header class="gallery-header">
-  <a href="index.html" class="back-btn">&larr; Back</a>
-  <div class="gallery-brand">FIKRI</div>
-</header>
+  <header class="gallery-header">
+    <a href="index.html#works" class="back-btn">← Back to works</a>
+    <a href="index.html" class="gallery-brand">F<span>.</span></a>
+  </header>
 
-<!-- HERO TITLE -->
-<section class="gallery-hero">
-  <div class="gallery-eyebrow" id="galleryCategory">3D Result</div>
-  <h1 class="gallery-title" id="galleryTitle">Gallery</h1>
-  <p class="gallery-desc" id="galleryDesc">Loading...</p>
-</section>
+  <main>
+    <section class="gallery-hero">
+      <div class="gallery-eyebrow reveal" id="galleryCategory">3D RESULT / SELECTED WORK</div>
+      <h1 class="gallery-title reveal" id="galleryTitle">Gallery</h1>
+      <p class="gallery-desc reveal" id="galleryDesc">Loading project details...</p>
+    </section>
 
-<!-- GRID GALLERY -->
-<section class="gallery-grid-section">
-  <div class="gallery-grid" id="galleryGrid">
-    <!-- Images akan di-inject lewat JS -->
+    <section class="gallery-grid-section">
+      <div class="section-heading reveal">
+        <span class="section-index">PROJECT / VISUAL ARCHIVE</span>
+        <span class="section-rule"></span>
+        <span class="section-side-note">CLICK IMAGE TO EXPAND</span>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close">×</button>
+    <button class="lightbox-nav lightbox-prev" onclick="navigateLightbox(event, -1)" aria-label="Previous">❮</button>
+    <img src="" alt="" id="lightboxImg" class="lightbox-img" />
+    <button class="lightbox-nav lightbox-next" onclick="navigateLightbox(event, 1)" aria-label="Next">❯</button>
   </div>
-</section>
 
-<!-- LIGHTBOX -->
-<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
-  <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close">&times;</button>
-  <button class="lightbox-nav lightbox-prev" onclick="navigateLightbox(event, -1)" aria-label="Previous">&#10094;</button>
-  <img src="" alt="" id="lightboxImg" class="lightbox-img"/>
-  <button class="lightbox-nav lightbox-next" onclick="navigateLightbox(event, 1)" aria-label="Next">&#10095;</button>
-</div>
+  <footer>
+    <div>© 2026 Fikri — All rights reserved</div>
+    <div>DESIGNED WITH PRECISION / BUILT WITH CURIOSITY</div>
+  </footer>
 
-<footer>
-  <div>© 2026 Fikri — All rights reserved</div>
-  <div>Designed with precision</div>
-</footer>
-
-<script src="gallery.js"></script>
-
+  <script src="gallery.js"></script>
+  <script src="reveal.js"></script>
 </body>
 </html>
